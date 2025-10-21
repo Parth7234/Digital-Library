@@ -1,0 +1,148 @@
+body {
+  font-family: sans-serif;
+}
+
+
+#add-card-btn {
+  padding: 10px 15px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+
+#gridContainer {
+  display: grid;
+ 
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background-color: #f4f4f4;
+}
+
+
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+
+.card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #222;
+  margin-top: 0;
+  margin-bottom: 0.25rem;
+}
+
+
+.card h2 {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #555;
+  margin: 0;
+}
+
+
+.card button {
+  font-weight: 700;
+  font-style: italic;
+  color: #007bff;
+  margin-top: 1rem;
+  width: 15%;
+}
+
+.card .delete{
+    color: red;
+}
+
+
+#add-book-dialog {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  padding: 1.5rem 2rem;
+  width: 90%;
+  max-width: 400px;
+}
+
+
+#add-book-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+
+#add-book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#add-book-form h3 {
+  margin: 0 0 1rem 0;
+  text-align: center;
+}
+
+
+#add-book-form p {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+#add-book-form label {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+#add-book-form input[type="text"],
+#add-book-form input[type="number"] {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.checkbox-group label {
+  margin-bottom: 0;
+}
+
+
+.button-group {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+
+.button-group button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.button-group button[type="submit"] {
+  background-color: #007bff;
+  color: white;
+}
+
+.button-group button[type="button"] {
+  background-color: #f1f1f1;
+  color: #333;
+}
